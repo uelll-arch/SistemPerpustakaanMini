@@ -102,25 +102,3 @@ Rudi masuk antrean nomor 1.
 Sari masuk antrean nomor 2.
 Buku Algoritma dan Pemrograman dikembalikan dan langsung dipinjam Rudi (antrean pertama).
 ```
-
----
-
-## ✦ Isi Repository
-
-```
-SistemPerpustakaanMini/
-├── Uasfiks_StrukturData.py    # seluruh kode program
-└── README.md                  # dokumen ini
-```
-
----
-
-## ✦ Pembuat
-
-**Candra Winata** · 20255520007
-Program Studi Informatika, Matana University
-Dosen Pengampu: Simon P. Barus
-
----
-
-<sub>Dibuat untuk memenuhi tugas Ujian Akhir Semester mata kuliah Struktur Data.</sub>
